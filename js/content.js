@@ -291,7 +291,7 @@ const CONTENT = {
           and messages get emailed to you automatically.                         */
   contact: {
     intro: "Reach out about research, collaborations, or opportunities.",
-    formspreeId: "",
+    formspreeId: "xdezeaoo",
   },
 
   /* ---------- RESUME tab ----------
