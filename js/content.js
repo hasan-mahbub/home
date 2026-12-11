@@ -14,6 +14,7 @@ const CONTENT = {
     links: {
       linkedin: "https://www.linkedin.com/in/hasan-mahbub/",
       github: "https://github.com/hasan-mahbub",
+      researchgate: "https://www.researchgate.net/profile/Md-Mahbub-Hasan-6",
       scholar: "https://scholar.google.com/citations?user=JBBWul8AAAAJ",
       email: "mdmahbub.hasan@student.nmt.edu",
     },
