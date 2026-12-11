@@ -65,6 +65,7 @@ function renderSidebar() {
       <div class="links-row">
         ${linkBtn(L.linkedin, ICON.linkedin, "LinkedIn")}
         ${linkBtn(L.github, ICON.github, "GitHub")}
+        ${linkBtn(L.github, ICON.researchgate, "Researchgate")}
         ${linkBtn(L.scholar, ICON.scholar, "Google Scholar")}
         ${L.email ? `<a class="icon-btn" href="mailto:${esc(L.email)}" title="Email">${ICON.mail}</a>` : ""}
       </div>
