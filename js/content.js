@@ -3,7 +3,7 @@ const CONTENT = {
   /* ---------- SIDEBAR: who you are ---------- */
   profile: {
     name: "Md Mahbub Hasan",
-    tagline: "PhD Candidate @ NMT",
+    tagline: "PhD Candidate@NMT",
     location: "Socorro, New Mexico, USA",
     // Put your photo at assets/profile.jpg (square image works best).
     // If the file is missing, your initials show instead.
