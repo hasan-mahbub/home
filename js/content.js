@@ -80,9 +80,9 @@ const CONTENT = {
      here = order on the page.                                                   */
   research: [
     {
-      title: "Multi-Modal Backdoor Attacks in Additive Manufacturing",
+      title: "Cross-Modal Backdoor Attacks in Additive Manufacturing",
       blurb: "Vision-based detection of backdoor attacks using layer-by-layer image analysis.",
-      description: "Ongoing work analyzing layer-by-layer images of printed parts to study and detect backdoor attacks in additive manufacturing, a computer-vision approach to CPS security. Submitted in Euro S&P(2026)",
+      description: "Ongoing work on proposing new backdoor attack vectors and analyzing layer-by-layer images of printed parts to study and detect attacks in additive manufacturing, a computer-vision approach to CPS security. Submitted in Euro S&P(2026)",
       tags: ["Computer Vision", "Backdoor Attacks", "Deep Learning", "Additive Manufacturing", " Vision Language Model"],
       image: "assets/projects/am-backdoor.png",
       link: "",
