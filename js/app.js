@@ -291,7 +291,7 @@ function showTab(id) {
 }
 
 /* ---------- init ---------- */
-document.title = (CONTENT.profile.name || "Portfolio") + "- Home";
+document.title = (CONTENT.profile.name || "Portfolio") + " - Home";
 renderSidebar();
 buildPanels();
 buildDock();
