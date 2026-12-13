@@ -130,7 +130,7 @@ const CONTENT = {
    {
       title: "Emergency-Vehicle-Aware Autonomous Driving - ROS 2, CARLA, PyTorch",
       blurb: "One-line summary.",
-      description: "Built a ROS 2 + CARLA driving stack that detects emergency sirens with a PANNs-based audio pipeline, localizes them through acoustic direction-of-arrival estimation, and triggers a map-aware lane-yield policy.",
+      description: "Currently working on a ROS 2 & CARLA driving stack that detects emergency sirens with a PANNs-based audio pipeline, localizes them through acoustic direction-of-arrival estimation, and triggers a map-aware lane-yield policy.",
       tags: ["CARLA", "ROS 2"],
       image: "assets/projects/carla-imitation-learning.jpg",
       link: "",
