@@ -21,7 +21,7 @@ const CONTENT = {
 
     welcome: "Welcome! This site collects my research, teaching, and background in AI-driven security for cyber-physical systems.",
 
-    availability: "Seeking a Summer 2027 research internship",
+    availability: "Summer 2027 research internship",
 
     // Short highlight skills for the sidebar (keep it to ~4-6).
     coreSkills: [

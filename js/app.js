@@ -261,11 +261,11 @@ function panelResume() {
    ======================================================================== */
 const TABS = [
   { id: "about",    label: "About",    icon: ICON.about,    render: panelAbout },
+  { id: "bio",      label: "Bio",      icon: ICON.bio,      render: panelBio },
   { id: "research", label: "Research", icon: ICON.research, render: panelResearch },
   { id: "projects", label: "Projects", icon: ICON.projects, render: panelProjects },
-  { id: "bio",      label: "Bio",      icon: ICON.bio,      render: panelBio },
-  { id: "contact",  label: "Contact",  icon: ICON.mail,     render: panelContact, after: wireContact },
   { id: "resume",   label: "Resume",   icon: ICON.resume,   render: panelResume },
+  { id: "contact",  label: "Contact",  icon: ICON.mail,     render: panelContact, after: wireContact },
 ];
 
 function buildPanels() {
@@ -291,7 +291,7 @@ function showTab(id) {
 }
 
 /* ---------- init ---------- */
-document.title = (CONTENT.profile.name || "Portfolio") + " — Portfolio";
+document.title = (CONTENT.profile.name || "Portfolio") + "- Home";
 renderSidebar();
 buildPanels();
 buildDock();
