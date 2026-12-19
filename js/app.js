@@ -87,7 +87,7 @@ function renderSidebar() {
       <ul class="skill-list">${skills}</ul>
     </div>` : ""}
 
-    ${certs ? `<div class="card sb-block">
+    ${certs ? `<div class="card sb-block" id="sb-certs">
       <div class="sb-label">Certifications</div>
       ${certs}
     </div>` : ""}
@@ -285,6 +285,8 @@ function buildDock() {
 function showTab(id) {
   document.querySelectorAll(".panel").forEach(p => p.classList.toggle("active", p.id === "panel-" + id));
   document.querySelectorAll(".dock-btn").forEach(b => b.classList.toggle("active", b.dataset.tab === id));
+  const certsBlock = document.getElementById("sb-certs");
+  if (certsBlock) certsBlock.style.display = (id === "about") ? "" : "none";
   const tab = TABS.find(t => t.id === id);
   if (tab && tab.after) tab.after();
   if (history.replaceState) history.replaceState(null, "", "#" + id);
