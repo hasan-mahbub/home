@@ -270,9 +270,9 @@ const CONTENT = {
     { group: "Programming", items: ["Python", "MATLAB", "C/C++", "R", "Bash"] },
     { group: "AI / ML", items: ["Deep Learning", "Graph Neural Networks", "Transformers", "Anomaly Detection", "Computer Vision"] },
     { group: "Security", items: ["Intrusion Detection (IDS)", "Cyber-Physical Systems", "CAN Bus Security", "Additive Manufacturing Security"] },
-    { group: "Tools & Systems", items: ["Linux", "Git", "Digital Twin", "PLC / Industrial Automation"] },
-    { group: "Embedded & Industrial", items: ["Arduino", "Raspberry Pi", "STM32", "Jetson Nano"] },
-    { group: "CAD & Fabrication", items: ["SOLIDWORKS", "AutoCAD", "KiCad", ";", "FDM 3D printers (Creality, Prusa, Bambu Lab)" ] },
+    { group: "Tools & Systems", items: ["Linux", "Git", "Digital Twin", "Industrial Automation"] },
+    { group: "Embedded & Industrial", items: ["Arduino", "Raspberry Pi", "STM32", "Jetson Nano", "PLC"] },
+    { group: "CAD & Fabrication", items: ["SOLIDWORKS", "AutoCAD", "KiCad", "FDM 3D printers (Creality, Prusa, Bambu Lab)" ] },
   ],
 
   awards: [
