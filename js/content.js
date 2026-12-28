@@ -40,6 +40,7 @@ const CONTENT = {
       { name: "Intrusion Detection Specialization (Johns Hopkins)", image: "assets/certs/ids.jpg" },
       { name: "Google AI Essentials Specialization", image: "assets/certs/googleai.jpg" },
       { name: "TinyML and On-Device Machine Learning", image: "assets/certs/on-device.png" },
+      { name: "Digital Twins", image: "assets/certs/DigitalTwins.png" },
       //{ name: "AWS ML Engineer Associate (in progress)", image: "" },
     ],
   },
