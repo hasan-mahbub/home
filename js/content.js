@@ -138,6 +138,14 @@ const CONTENT = {
       link: "",
     },
     {
+      title: "GPU Compute Server - Slurm, 2× NVIDIA RTX PRO 6000 Blackwell",
+      blurb: "One-line summary.",
+      description: "Built and administered a shared dual-GPU Slurm server (2× NVIDIA RTX PRO 6000 Blackwell) for the research lab; configured JupyterHub and VPN remote access, used for training of deep-learning and vision-language models.",
+      tags: ["Slurm", "CUDA", "GPU computing", "Linux administration"],
+      image: "assets/projects/comserver.jpg",
+      link: "",
+    },
+    {
       title: "Prompt Injection and Command Authorization in an LLM-Assisted Drone Control",
       blurb: "One-line summary.",
       description: "This project investigates whether application-level access control can prevent an LLM-assisted drone agent from acting on instructions embedded in untrusted mission notes. We implement a prototype using Ollama, two locally hosted Llama models, and ArduPilot Software-in-the-Loop (SITL).",
