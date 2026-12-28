@@ -40,7 +40,7 @@ const CONTENT = {
       { name: "Intrusion Detection Specialization (Johns Hopkins)", image: "assets/certs/ids.jpg" },
       { name: "Google AI Essentials Specialization", image: "assets/certs/googleai.jpg" },
       { name: "TinyML and On-Device Machine Learning", image: "assets/certs/on-device.png" },
-      { name: "Digital Twins", image: "assets/certs/DigitalTwins.png" },
+      { name: "Digital Twins (University of Michigan)", image: "assets/certs/DigitalTwins.png" },
       //{ name: "AWS ML Engineer Associate (in progress)", image: "" },
     ],
   },
@@ -223,7 +223,7 @@ const CONTENT = {
   experience: [
     {
       start: "Aug 2024", end: "Present", current: true,
-      role: "Graduate Teaching Assistant / Lab Instructor",
+      role: "Graduate Teaching Assistant",
       org: "New Mexico Tech",
       detail: "Instruct undergraduate labs including circuit analysis, mixed electronics, DSP, stochastic processes & communication, and electrodynamics.",
     },
