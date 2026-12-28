@@ -364,3 +364,11 @@ body::before {
   .dock-btn { padding: 8px 11px; }
   .dock-btn .dock-label { display: none; }
 }
+
+/* Certifications: show on the About tab only, every screen size */
+body:not([data-tab="about"]) .about-only { display: none; }
+
+/* Welcome, Availability, Core Skills: hide off the About tab only on mobile */
+@media (max-width: 920px) {
+  body:not([data-tab="about"]) .about-only-mobile { display: none; }
+}

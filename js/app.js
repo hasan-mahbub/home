@@ -72,17 +72,17 @@ function renderSidebar() {
       </div>
     </div>
 
-    ${p.welcome ? `<div class="card sb-block about-only">
+    ${p.welcome ? `<div class="card sb-block about-only-mobile">
       <div class="sb-label">Welcome</div>
       <div class="welcome-text">${esc(p.welcome)}</div>
     </div>` : ""}
 
-    ${p.availability ? `<div class="card sb-block about-only">
+    ${p.availability ? `<div class="card sb-block about-only-mobile">
       <div class="sb-label">Availability</div>
       <div class="availability-text"><strong>${esc(p.availability)}</strong></div>
     </div>` : ""}
 
-    ${skills ? `<div class="card sb-block about-only">
+    ${skills ? `<div class="card sb-block about-only-mobile">
       <div class="sb-label">Core Skills</div>
       <ul class="skill-list">${skills}</ul>
     </div>` : ""}
@@ -285,7 +285,7 @@ function buildDock() {
 function showTab(id) {
   document.querySelectorAll(".panel").forEach(p => p.classList.toggle("active", p.id === "panel-" + id));
   document.querySelectorAll(".dock-btn").forEach(b => b.classList.toggle("active", b.dataset.tab === id));
-  document.querySelectorAll(".about-only").forEach(el => el.style.display = (id === "about") ? "" : "none");
+  document.body.dataset.tab = id;
   const tab = TABS.find(t => t.id === id);
   if (tab && tab.after) tab.after();
   if (history.replaceState) history.replaceState(null, "", "#" + id);
