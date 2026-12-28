@@ -19,7 +19,7 @@ const CONTENT = {
       email: "mdmahbub.hasan@student.nmt.edu",
     },
 
-    welcome: "Welcome! This site collects my research, teaching, and background in AI-driven security for cyber-physical systems.",
+    welcome: "This site collects my research, teaching, and background in AI-driven security for cyber-physical systems.",
 
     availability: "Summer 2027 research internship",
 
