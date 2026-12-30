@@ -16,6 +16,7 @@ const CONTENT = {
       github: "https://github.com/hasan-mahbub",
       researchgate: "https://www.researchgate.net/profile/Md-Mahbub-Hasan-6",
       scholar: "https://scholar.google.com/citations?user=JBBWul8AAAAJ",
+      orcid: "https://orcid.org/0009-0002-2226-6494",
       email: "mdmahbub.hasan@student.nmt.edu",
     },
 
@@ -29,7 +30,7 @@ const CONTENT = {
       "Intrusion Detection",
       "Cyber-Physical Systems",
       "Deep Learning",
-      "Python, C/C++",
+      "Python, C/C++, R",
       "Robotics, Automation",
     ],
 
@@ -154,7 +155,7 @@ const CONTENT = {
       link: "",
     },
     {
-      title: " Route Validation Policies Against BGP Hijacking",
+      title: "Route Validation Policies Against BGP Hijacking",
       blurb: "Evaluating ROV and ROV++-style defenses against BGP hijacking under partial deployment.",
       description: "Implements standard Route Origin Validation (ROV) and a stronger ROV++-inspired policy that filters suspicious subprefix and superprefix announcements, evaluating effectiveness against BGP hijacking and the impact of partial deployment across ASes.",
       tags: ["BGP Security", "Route Origin Validation", "Network Security", "Simulation"],
