@@ -231,16 +231,16 @@ const CONTENT = {
   /* ---------- BIO tab: experience, education, skills, awards ---------- */
   experience: [
     {
-      start: "Aug 2024", end: "Present", current: true,
-      role: "Graduate Teaching Assistant",
-      org: "New Mexico Tech",
-      detail: "Instruct undergraduate labs including circuit analysis, mixed electronics, DSP, stochastic processes & communication, and electrodynamics.",
-    },
-    {
       start: "Aug 2023", end: "Present", current: true,
       role: "Graduate Research Assistant",
       org: "New Mexico Tech",
       detail: "Research on distributed networks, cybersecurity, and digital-twin design for the additive manufacturing industry, funded by an EPSCoR E-RISE grant.",
+    },
+    {
+      start: "Aug 2024", end: "Present", current: true,
+      role: "Graduate Teaching Assistant",
+      org: "New Mexico Tech",
+      detail: "Instruct undergraduate labs including circuit analysis, mixed electronics, DSP, stochastic processes & communication, and electrodynamics.\n**Fall 2024**\nEE-3061 Mixed Electronics Lab I (TA),\nEE-4011 Stochastic Processes & Communication (TA),\nEE-4031 Electrodynamics (TA).\n**Spring 2025**\nEE-3062 Mixed Electronics Lab II (TA),\nEE-4072 Digital Signal Processing (TA).\n**Fall 2025**\nEE-4011 Stochastic Processes & Communication (Grader),\nEE-4031 Electrodynamics (TA).\n**Spring 2026**\nEE-4072 Digital Signal Processing (TA),\nEE-4072L Digital Signal Processing Lab (TA).",
     },
     {
       start: "2021", end: "2022", current: false,

@@ -156,7 +156,7 @@ function panelBio() {
       </div>
       <div class="tl-role">${esc(e.role)}</div>
       <div class="tl-org">${esc(e.org)}</div>
-      ${e.detail ? `<div class="tl-detail">${esc(e.detail)}</div>` : ""}
+      ${e.detail ? `<div class="tl-detail">${esc(e.detail).replace(/\n/g, "<br>").replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")}</div>` : ""}
     </div>`).join("");
 
   const edu = (CONTENT.education || []).map(e => `
